@@ -1,0 +1,79 @@
+{
+  "name": "@farfarfun-ui/dialog",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Imperative Dialog and Drawer components for Vue 3 + Element Plus (farfarfun-ui)",
+  "keywords": [
+    "farfarfun-ui",
+    "dialog",
+    "drawer",
+    "element-plus",
+    "vue3",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farfarfun-ui/funui-dialog.git"
+  },
+  "homepage": "https://github.com/farfarfun-ui/funui-dialog#readme",
+  "bugs": {
+    "url": "https://github.com/farfarfun-ui/funui-dialog/issues"
+  },
+  "publishConfig": {
+    "registry": "https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/",
+    "access": "restricted"
+  },
+  "main": "dist/index.umd.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.es.js",
+      "require": "./dist/index.umd.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=12"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.build.json",
+    "test": "vitest run -c test/vitest.config.ts",
+    "prepack": "pnpm run build"
+  },
+  "peerDependencies": {
+    "element-plus": "^2.0.0",
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "@farfarfun-ui/utils": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/test-utils": "^2.4.6",
+    "element-plus": "^2.14.0",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.13",
+    "vue-tsc": "^3.2.5"
+  },
+  "funbuild": {
+    "latest-packages": [
+      "@farfarfun-ui/utils"
+    ]
+  }
+}
