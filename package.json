@@ -1,6 +1,6 @@
 {
   "name": "@farfarfun-ui/dialog",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": false,
   "type": "module",
   "description": "Imperative Dialog and Drawer components for Vue 3 + Element Plus (farfarfun-ui)",
@@ -58,7 +58,7 @@
     "vue": "^3.4.0"
   },
   "dependencies": {
-    "@farfarfun-ui/utils": "^0.1.4"
+    "@farfarfun-ui/utils": "^0.1.5"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
