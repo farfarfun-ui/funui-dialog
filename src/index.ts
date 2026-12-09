@@ -21,6 +21,15 @@ export {
   closeAllDrawer
 } from "./drawer/store";
 
+export {
+  message,
+  closeAllMessage,
+  type MessageParams,
+  type MessageStyle,
+  type MessageTypes,
+  type MessagePlacement
+} from "./message";
+
 export type {
   ArgsType,
   ButtonProps,
